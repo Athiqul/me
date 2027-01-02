@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://athiqul.github.io/me/sitemap.xml
